@@ -44,4 +44,8 @@ I'm a Computer Science Engineering student passionate about programming, technol
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=harishsahu-dev&theme=tokyonight)
 
+### 👀 Profile Visitors
+
+![Visitors](https://komarev.com/ghpvc/?username=harishsahu-dev&color=blue&style=for-the-badge)
+
 ⭐ Thanks for visiting my profile!
