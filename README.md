@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Harish Sahu 👋
 
-<!--
-**harishsahu-dev/harishsahu-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student passionate about programming, technology, and building meaningful projects.
+
+🚀 About Me
+
+- 🎓 B.Tech Student in Computer Science Engineering
+- 💻 Currently learning C and Python
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🌐 Exploring Web Development
+- 📚 Continuously learning and improving my technical skills
+- 🎯 Focused on building real-world projects
+
+🛠️ Technologies & Tools
+
+- Languages: C, Python
+- Currently Exploring: Git, GitHub, Web Development
+- Interests: AI/ML, Software Development, Technology
+
+🌐 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/harish-sahu-tech
+- GitHub: https://github.com/harishsahu-dev
+
+---
+
+⭐ Thanks for visiting my profile!
